@@ -1,0 +1,20 @@
+# IntelliJ / IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment secrets (sadece .env gizlenir, .env.example GitHub'a gider)
+.env
+
+# Backend (Java / Maven)
+backend/target/
+backend/.mvn/timing.properties
+*.log
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
